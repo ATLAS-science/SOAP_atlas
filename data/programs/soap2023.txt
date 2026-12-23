@@ -1,0 +1,20 @@
+# SOAP 2023 (12th SOAP), held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/SOAP-2023; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Pietro Ferrara {Pietro Ferrara Dblpcgxdfad} [organizer]; Liana Hadarean {Liana Hadarean Dblpajxjigc} [organizer]
+@session Programme | 
+@keynote Sound and Precise Static Analysis using a generalization of Static Single Assignment and Value Numbering | Tucker Taft
+@keynote Flux: Refinement types for Rust | Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@keynote Applications of Symbolic Execution | William Hallahan {William Hallahan Dblpcaixhedf}
+@session Papers | 
+Combining E-Graphs with Abstract Interpretation | Samuel Coward {Samuel Coward Dblpchdxgacg}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Theo Drane {Theo Drane Dblpcdxbajfe}
+Static Analysis of Data Transformations in Jupyter Notebooks | Luca Negrini {Luca Negrini Dblpcggxhhegyb}; Guruprerana Shabadi {Guruprerana Shabadi Dblpdejxbbif}; Caterina Urban {Caterina Urban Dblpbdaxjiec}
+Speeding up Static Analysis with the Split Operator | Vincenzo Arceri {Vincenzo Arceri Dblpbjfxfihi}; Greta Dolcetti {Greta Dolcetti Dblpdejxbbcf}; Enea Zaffanella {Enea Zaffanella Dblpabxbdjg}
+When Long Jumps Fall Short: Control-Flow Tracking and Misuse Detection for Non-local Jumps in C | Michael Schwarz {Michael Schwarz Dblpaixbbbhyh}; Julian Erhard {Julian Erhard Dblpcgbxbbbi}; Vesal Vojdani {Vesal Vojdani Dblpjaxhccg}; Simmo Saan {Simmo Saan Dblpciixbfaj}; Helmut Seidl {Helmut Seidl Dblpsxhelmutseidl}
+HWASanIO: Detecting C/C++ Intra-object Overflows with Memory Shading | Konrad Hohentanner {Konrad Hohentanner Dblpdbdxedbg}; Florian Kasten {Florian Kasten Dblpdejxbcei}; Lukas Auer {Lukas Auer Dblpfcxdgic}
+Extensible and Scalable Architecture for Hybrid Analysis | Marc Miltenberger {Marc Miltenberger Dblpbicxehci}; Steven Arzt {Steven Arzt Dblpbdcxdebe}
+User-Assisted Code Query Optimization | Ben Liblit {Ben Liblit Dblplxbenliblit}; Yingjun Lyu {Yingjun Lyu Dblpbghxhigh}; Rajdeep Mukherjee {Rajdeep Mukherjee Dblpbcexdiad}; Omer Tripp {Omer Tripp Dblpaixhagc}; Yanjun Wang {Yanjun Wang Dblpfcxfaigyf}
+Completeness Thresholds for Memory Safety of Array Traversing Programs | Tobias Reinhard {Tobias Reinhard Dblphcxbfji}; Justus Fasse {Justus Fasse Dblpdbaxjejd}; Bart Jacobs {Bart Jacobs Dblpjxbartjacobsc}
+Crosys: Cross Architectural Dynamic Analysis | Sangrok Lee {Sangrok Lee Dblpfgxgbbc}; Jieun Lee {Jieun Lee Dblpgexeigj}; Jaeyong Ko {Jaeyong Ko Dblpbfcxfdgh}; Jaewoo Shim {Jaewoo Shim Dblpbjexdcdh}
+RaceInjector: Injecting Races to Evaluate and Learn Dynamic Race Detection Algorithms | Michael Wang {Michael Wang Dblpaixbgic}; Shashank Srikant {Shashank Srikant Dblpfcxihhc}; Malavika Samak {Malavika Samak Dblpbebxaecj}; Una-May O'Reilly {Una-May O'Reilly Dblpoxunamayoreilly}

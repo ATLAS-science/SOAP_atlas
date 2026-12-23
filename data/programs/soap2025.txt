@@ -1,0 +1,17 @@
+# SOAP 2025 (14th SOAP), held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/SOAP-2025; https://dblp.org/db/conf/soap-ws/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Kihong Heo {Kihong Heo Dblpbhxbbfbf} [organizer]; Luca Negrini {Luca Negrini Dblpcggxhhegyb} [organizer]
+@session Programme | 
+@keynote The MemCAD static analyser: shape, value and collection abstraction and application to OS verification | Xavier Rival {Xavier Rival Dblprxxavierrival}
+@keynote Static Analysis from Code Graphs to Neural Networks | Yulei Sui {Yulei Sui Dblpfixbafgh}
+@keynote Building X-Ray for enterprise-scale software | Charles Zhang {Charles Zhang Dblpfbxhaaiyb}
+@session Papers | 
+Beyond Affine Loops: A Geometric Approach to Program Synthesis | Erdenebayar Bayarmagnai {Erdenebayar Bayarmagnai Dblpdhhxhdfa}; Fatemeh Mohammadi {Fatemeh Mohammadi Dblpafxbaegg}; Rémi Prébet {Rémi Prébet Dblpccjxfajb}
+Optimizing Type Migration for LLM-Based C-to-Rust Translation: A Data Flow Graph Approach | Qingxiao Xu {Qingxiao Xu Dblpdebxhajb}; Jeff Huang {Jeff Huang Dblpgixehagyb}
+Compositional Static Callgraph Reachability Analysis for WhatsApp Android App Health | Ákos Hajdu {Ákos Hajdu Dblpbfaxhibh}; Roman Lee {Roman Lee Dblpeahxdiig}; Gavin Weng {Gavin Weng Dblpeahxdgha}; Nilesh Agrawal {Nilesh Agrawal Dblpcbexciii}; Jérémy Dubreil {Jérémy Dubreil Dblpdjxheeh}
+Towards Bit-Level Dominance Preserving Quantization of Neural Classifiers | Dorra Ben Khalifa {Dorra Ben Khalifa Dblpcgexcfjc}; Matthieu Martel {Matthieu Martel Dblpicxdhde}
+Universal High-Performance CFL-Reachability via Matrix Multiplication | Ilia Muravev {Ilia Muravev Dblpdghxdiid}; Semyon V. Grigorev {Semyon V. Grigorev Dblpbibxjjad}
+Scalable Language Agnostic Taint Tracking using Explicit Data Dependencies | Sedick David Baker Effendi {Sedick David Baker Effendi Dblpcgixaefa}; Xavier Pinho {Xavier Pinho Dblpdfixehce}; Andrei Michael Dreyer {Andrei Michael Dreyer Dblpdfbxcgia}; Fabian Yamaguchi {Fabian Yamaguchi Dblpggxbbaje}
+Pick Your Call Graphs Well: On Scaling IFDS-Based Data-Flow Analyses | Kadiray Karakaya {Kadiray Karakaya Dblpciixbagb}; Palaniappan Muthuraman {Palaniappan Muthuraman Dblpeahxecej}; Eric Bodden {Eric Bodden Dblpjexfhee}

@@ -1,0 +1,17 @@
+# SOAP 2022 (11th SOAP), held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/SOAP-2022; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Laure Gonnord {Laure Gonnord Dblpcixdiie} [organizer]; Laura Titolo {Laura Titolo Dblpdexjiib} [organizer]
+@session Programme | 
+@keynote Program Analysis for the Optimization and Verification of (Ethereum) Smart Contracts | Elvira Albert {Elvira Albert Dblpaxelviraalbert}
+@keynote Static Analysis for Data Scientists | Caterina Urban {Caterina Urban Dblpbdaxjiec}
+@keynote Using static analysis to scale security at Meta | Francesco Logozzo {Francesco Logozzo Dblpjcxd}
+@session Papers | 
+BinFPE: accurate floating-point exception detection for GPU applications | Ignacio Laguna {Ignacio Laguna Dblphixfdac}; Xinyi Li {Xinyi Li Dblpbdjxecfh}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}
+Modeling code manipulation in JIT compilers | HeuiChan Lim {HeuiChan Lim Dblpcfgxjfdf}; Xiyu Kang {Xiyu Kang Dblpdagxigbh}; Saumya Debray {Saumya Debray Dblpdxskdebray}
+Statically detecting data leakages in data science code | Pavle Subotic {Pavle Subotic Dblpbcexijha}; Uros Bojanic {Uros Bojanic Dblpdccxehie}; Milan Stojic {Milan Stojic Dblpdaexdddg}
+Ensuring determinism in blockchain software with GoLiSA: an industrial experience report | Luca Olivieri {Luca Olivieri Dblpcdcxefdd}; Fabio Tagliaferro {Fabio Tagliaferro Dblpdabxjhcj}; Vincenzo Arceri {Vincenzo Arceri Dblpbjfxfihi}; Marco Ruaro {Marco Ruaro Dblpdccxehid}; Luca Negrini {Luca Negrini Dblpcggxhhegyb}; Agostino Cortesi {Agostino Cortesi Dblpcxacortesi}; Pietro Ferrara {Pietro Ferrara Dblpcgxdfad}; Fausto Spoto {Fausto Spoto Dblpcbxbjgj}; Enrico Talin {Enrico Talin Dblpdccxehja}
+ADA: a tool for visualizing the architectural overview of open-source repositories | Md Rakib Hossain Misu {Md Rakib Hossain Misu Dblpcbfxhhdf}; Aleksandar Sasa Janjanin {Aleksandar Sasa Janjanin Dblpdccxehii}; Zhiqiang Bian {Zhiqiang Bian Dblpggxccfh}; Valentin-Sebastian Burlacu {Valentin-Sebastian Burlacu Dblpdccxehih}; Naum Anteski {Naum Anteski Dblpdccxehig}
+Abstract interpretation of Michelson smart-contracts | Guillaume Bau {Guillaume Bau Dblpdccxehif}; Antoine Miné {Antoine Miné Dblpgixbehj}; Vincent Botbol {Vincent Botbol Dblpbdaxaeag}; Mehdi Bouaziz {Mehdi Bouaziz Dblpbcbxbfgb}
+Towards an implementation of differential dynamic logic in PVS | J. Tanner Slagel {J. Tanner Slagel Dblpbjfxffce}; César A. Muñoz {César A. Muñoz Dblpcgxcahj}; Swee Balachandran {Swee Balachandran Dblpcaexdgdg}; Mariano M. Moscato {Mariano M. Moscato Dblpidxeeai}; Aaron Dutle {Aaron Dutle Dblpbccxdahj}; Paolo Masci {Paolo Masci Dblpjgxfeae}; Lauren M. White {Lauren M. White Dblpdfdxjffe}

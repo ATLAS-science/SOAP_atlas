@@ -1,0 +1,11 @@
+# SOAP 2015 (4th SOAP), held with PLDI 2015
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anders Møller {Anders Møller Dblpffxghdj} [organizer]; Mayur Naik {Mayur Naik Dblpjcxghje} [organizer]
+@session Papers | 
+Using targeted symbolic execution for reducing false-positives in dataflow analysis | Steven Arzt {Steven Arzt Dblpbdcxdebe}; Siegfried Rasthofer {Siegfried Rasthofer Dblpbbjxbgfa}; Robert Hahn {Robert Hahn Dblpbhxefjd}; Eric Bodden {Eric Bodden Dblpjexfhee}
+Understanding caller-sensitive method vulnerabilities: a class of access control vulnerabilities in the Java platform | Cristina Cifuentes {Cristina Cifuentes Dblpjexdaj}; Andrew Gross {Andrew Gross Dblpbgexbeda}; Nathan Keynes {Nathan Keynes Dblpcjxgddf}
+Combining type-analysis with points-to analysis for analyzing Java library source-code | Nicholas Allen {Nicholas Allen Dblpbgaxhhfh}; Padmanabhan Krishnan {Padmanabhan Krishnan Dblpacxcbaa}; Bernhard Scholz {Bernhard Scholz Dblpdfxcide}
+Droidel: a general approach to Android framework modeling | Sam Blackshear {Sam Blackshear Dblpigxiaai}; Alexandra Gendreau {Alexandra Gendreau Dblpcdgxfddd}; Bor-Yuh Evan Chang {Bor-Yuh Evan Chang Dblpgixgacj}
+Design your analysis: a case study on implementation reusability of data-flow functions | Johannes Lerch {Johannes Lerch Dblpbcixfibd}; Ben Hermann {Ben Hermann Dblpbehxhjhb}

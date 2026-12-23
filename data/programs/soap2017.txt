@@ -1,0 +1,14 @@
+# SOAP 2017 (6th SOAP), held with PLDI 2017
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Karim Ali {Karim Ali Dblpccxhchbyb} [organizer]; Cristina Cifuentes {Cristina Cifuentes Dblpjexdaj} [organizer]
+@session Papers | 
+Revisiting recency abstraction for JavaScript: towards an intuitive, compositional, and efficient heap abstraction | Jihyeok Park {Jihyeok Park Dblpbeexecec}; Xavier Rival {Xavier Rival Dblprxxavierrival}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}
+A Datalog model of must-alias analysis | George Balatsouras {George Balatsouras Dblpbdgxbafb}; Kostas Ferles {Kostas Ferles Dblpcacxbghj}; George Kastrinis {George Kastrinis Dblpffxbbeeb}; Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+An efficient tunable selective points-to analysis for large codebases | Behnaz Hassanshahi {Behnaz Hassanshahi Dblpbddxihea}; Raghavendra Kagalavadi Ramesh {Raghavendra Kagalavadi Ramesh Dblpaixdhdi}; Padmanabhan Krishnan {Padmanabhan Krishnan Dblpacxcbaa}; Bernhard Scholz {Bernhard Scholz Dblpdfxcide}; Yi Lu {Yi Lu Dblplxyilud}
+SootKeeper: runtime reusability for modular static analysis | Florian Kübler {Florian Kübler Dblpcaaxhcfi}; Patrick Müller {Patrick Müller Dblpbbgxhjcf}; Ben Hermann {Ben Hermann Dblpbehxhjhb}
+Porting doop to Soufflé: a tale of inter-engine portability for Datalog-based analyses | Tony Antoniadis {Tony Antoniadis Dblpcafxggca}; Konstantinos Triantafyllou {Konstantinos Triantafyllou Dblpcafxgffi}; Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+Systematic approaches for increasing soundness and precision of static analyzers | Esben Sparre Andreasen {Esben Sparre Andreasen Dblpbedxcgba}; Anders Møller {Anders Møller Dblpffxghdj}; Benjamin Barslev Nielsen {Benjamin Barslev Nielsen Dblpcafxghag}
+On the construction of soundness oracles | Jens Dietrich {Jens Dietrich Dblpicxcjha}; Li Sui {Li Sui Dblpjdxcbef}; Shawn Rasheed {Shawn Rasheed Dblpcabxhjga}; Amjed Tahir {Amjed Tahir Dblpcjxbbajf}
+Hermes: assessment and creation of effective test corpora | Michael Reif {Michael Reif Dblpbghxhidh}; Michael Eichberg {Michael Eichberg Dblpggxdibi}; Ben Hermann {Ben Hermann Dblpbehxhjhb}; Mira Mezini {Mira Mezini Dblpmxmiramezini}

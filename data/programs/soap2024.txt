@@ -1,0 +1,18 @@
+# SOAP 2024 (13th SOAP), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/SOAP-2024; https://dblp.org/db/conf/soap-ws/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Raphaël Monat {Raphaël Monat Dblpbjdxahia} [organizer]; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf} [organizer]
+@session Programme | 
+@keynote Recent Advances in Floating-point (Static) Analyses | Eva Darulova {Eva Darulova Dblphfxbadcc}
+@keynote Challenges and Opportunities in Program Analysis for JavaScript | Anders Møller {Anders Møller Dblpffxghdj}
+@keynote Lightweight Resource Leak Verification and Inference | Manu Sridharan {Manu Sridharan Dblpidxcffj}
+@session Papers | 
+Dr Wenowdis: Specializing Dynamic Language C Extensions using Type Information | Maxwell Bernstein {Maxwell Bernstein Dblpdhbxjcaj}; Carl Friedrich Bolz-Tereick {Carl Friedrich Bolz-Tereick Dblpfaxchag}
+Interleaving Static Analysis and LLM Prompting | Patrick J. Chapman {Patrick J. Chapman Dblpdhixeejd}; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}; Aditya V. Thakur {Aditya V. Thakur Dblpgixbjef}
+A Better Approximation for Interleaved Dyck Reachability | Giovanna Kobus Conrado {Giovanna Kobus Conrado Dblpdeexafjg}; Andreas Pavlogiannis {Andreas Pavlogiannis Dblpehxiadh}
+Interactive Source-to-Source Optimizations Validated using Static Resource Analysis | Guillaume Bertholon {Guillaume Bertholon Dblpceixdbjd}; Arthur Charguéraud {Arthur Charguéraud Dblpffxfaac}; Thomas Koehler {Thomas Koehler Dblpajxbcibyf}; Begatim Bytyqi {Begatim Bytyqi Dblpdhixdife}; Damien Rouhling {Damien Rouhling Dblpbffxjjaa}
+When to Stop Going Down the Rabbit Hole: Taming Context-Sensitivity on the Fly | Julian Erhard {Julian Erhard Dblpcgbxbbbi}; Johanna Franziska Schinabeck {Johanna Franziska Schinabeck Dblpdhixdjje}; Michael Schwarz {Michael Schwarz Dblpaixbbbhyh}; Helmut Seidl {Helmut Seidl Dblpsxhelmutseidl}
+ValBench: Benchmarking Exact Value Analysis | Marc Miltenberger {Marc Miltenberger Dblpbicxehci}; Steven Arzt {Steven Arzt Dblpbdcxdebe}
+Static Analysis for Transitioning to CHERI C/C++ | Irina Dudina {Irina Dudina Dblpbcbxacif}; Ian Stark {Ian Stark Dblpaixddjf}
+Misconceptions about Loops in C | Martin Brain {Martin Brain Dblpcfxcibe}; Mahdi Malkawi {Mahdi Malkawi Dblpdhixffhb}

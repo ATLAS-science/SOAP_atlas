@@ -1,0 +1,16 @@
+# One row per edition of SOAP. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2012	1	pldi	June 14, 2012	Beijing, China	https://dblp.org/db/conf/pldi/
+2	2013	2	pldi	June 20, 2013	Seattle, WA, USA	https://dblp.org/db/conf/pldi/
+3	2014	3	pldi	June 12, 2014	Edinburgh, UK	https://dblp.org/db/conf/pldi/
+4	2015	4	pldi	June 15-17, 2015	Portland, OR, USA	https://dblp.org/db/conf/pldi/
+5	2016	5	pldi	June 14, 2016	Santa Barbara, CA, USA	https://dblp.org/db/conf/pldi/
+6	2017	6	pldi	June 18, 2017	Barcelona, Spain	https://dblp.org/db/conf/pldi/
+7	2019	8	pldi	June 22, 2019	Phoenix, AZ, USA	https://dblp.org/db/conf/pldi/
+8	2020	9	pldi	June 15, 2020	London, UK (held online)	https://dblp.org/db/conf/pldi/
+9	2021	10	pldi	June 22, 2021	Montreal, Canada (held online)	https://dblp.org/db/conf/pldi/
+10	2022	11	pldi	June 14, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/SOAP-2022
+11	2023	12	pldi	June 17, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/SOAP-2023
+12	2024	13	pldi	June 25, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/SOAP-2024
+13	2025	14	pldi	June 16, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/SOAP-2025
+14	2026	15	pldi	June 16, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/SOAP-2026

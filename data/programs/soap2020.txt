@@ -1,0 +1,10 @@
+# SOAP 2020 (9th SOAP), held with PLDI 2020
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Paddy Krishnan {Paddy Krishnan Dblpcdcxjhbg} [organizer]; Christoph Reichenbach {Christoph Reichenbach Dblpjixefch} [organizer]
+@session Papers | 
+Formal reasoning and the hacker way (keynote) | Peter W. O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}
+TACAI: an intermediate representation based on abstract interpretation | Michael Reif {Michael Reif Dblpbghxhidh}; Florian Kübler {Florian Kübler Dblpcaaxhcfi}; Dominik Helm {Dominik Helm Dblpcaaxhcba}; Ben Hermann {Ben Hermann Dblpbehxhjhb}; Michael Eichberg {Michael Eichberg Dblpggxdibi}; Mira Mezini {Mira Mezini Dblpmxmiramezini}
+Value and allocation sensitivity in static Python analyses | Raphaël Monat {Raphaël Monat Dblpbjdxahia}; Abdelraouf Ouadjaout {Abdelraouf Ouadjaout Dblpbhxcajh}; Antoine Miné {Antoine Miné Dblpgixbehj}
+Explaining bug provenance with trace witnesses | Jixiang Shen {Jixiang Shen Dblpbdgxjdic}; Xi Wu {Xi Wu Dblpdhxeegfyf}; Neville Grech {Neville Grech Dblpgcxjbbg}; Bernhard Scholz {Bernhard Scholz Dblpdfxcide}; Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
