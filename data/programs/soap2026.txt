@@ -1,0 +1,18 @@
+# SOAP 2026 (15th SOAP), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/SOAP-2026; https://dblp.org/db/conf/soap-ws/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yue Li {Yue Li Dblpgbxfaayg} [organizer]; Debasmita Lohar {Debasmita Lohar Dblpbhfxccdi} [organizer]
+@session Programme | 
+@keynote How Context-Sensitive Static Analysis Led to the Best Smart Contract Decompiler | Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+@keynote Compositional Data-Flow Analysis at Industrial Scale | Michael Emmi {Michael Emmi Dblphgxfibj}
+@keynote Compiler-assisted Translation Validation | Qirun Zhang {Qirun Zhang Dblpbixifcd}
+@session Papers | 
+Exploring Locally Bounded Translation Validation | Alborz Jelvani {Alborz Jelvani Dblpdbgxjjea}; Richard P. Martin {Richard P. Martin Dblpffxdjec}; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+Ravencheck: Effectively-Propositional Reasoning for Rust | Kunha Kim {Kunha Kim Dblpedixhcce}; Nicholas V. Lewchenko {Nicholas V. Lewchenko Dblpcbaxgeac}; Bor-Yuh Evan Chang {Bor-Yuh Evan Chang Dblpgixgacj}; Gowtham Kaki {Gowtham Kaki Dblpbfexccgj}
+Compile-Time Java Stream Fusion via mapMulti | Yegor Bugayenko {Yegor Bugayenko Dblpbhxhaig}; Maxim Trunnikov {Maxim Trunnikov Dblpedgxjhgf}; Vladimir Zakharov {Vladimir Zakharov Dblpeixhjbj}
+Conditional Execution of Transpiler Passes Based on Per-Script Feature Detection | Rishipal Singh Bhatia {Rishipal Singh Bhatia Dblpedcxfijd}
+Scaling Static Code Analysis Adoption at WhatsApp iOS | Ákos Hajdu {Ákos Hajdu Dblpbfaxhibh}; Jorge Mendez {Jorge Mendez Dblpdgixgjef}; Sander van Valkenburg {Sander van Valkenburg Dblpedixhcab}; Artem Kupriianets {Artem Kupriianets Dblpedixhddi}; Matteo Marescotti {Matteo Marescotti Dblpbgixbbej}; Dulma Churchill {Dulma Churchill Dblpedixhbhh}; Sopot Cela {Sopot Cela Dblpdhgxhjdi}
+On the Effectiveness of Modular Testing in EvoSuite | Elizabeth Dinella {Elizabeth Dinella Dblpcbexiaca}
+LLM-Integrated Declarative Program Analysis | Sara Baradaran {Sara Baradaran Dblpdccxjchh}; Amirmohammad Nazari {Amirmohammad Nazari Dblpdgcxfich}; Mukund Raghothaman {Mukund Raghothaman Dblpadxbafei}
+Detecting Data Leaks in Multi-user LLM Apps via Automated User-Scoped Taint Analysis | Sanjib Kumar Sen {Sanjib Kumar Sen Dblpedixhdch}; Bozhen Liu {Bozhen Liu Dblpccaxjcce}

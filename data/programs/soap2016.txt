@@ -1,0 +1,11 @@
+# SOAP 2016 (5th SOAP), held with PLDI 2016
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Charles Zhang {Charles Zhang Dblpfbxhaai} [organizer]; Xavier Rival {Xavier Rival Dblprxxavierrival} [organizer]
+@session Papers | 
+Towards cross-platform cross-language analysis with soot | Steven Arzt {Steven Arzt Dblpbdcxdebe}; Tobias Kussmaul {Tobias Kussmaul Dblpbidxbgbd}; Eric Bodden {Eric Bodden Dblpjexfhee}
+Iceberg: a tool for static analysis of Java critical sections | Michael D. Shah {Michael D. Shah Dblpbidxbfhg}; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}
+Toward an automated benchmark management system | Lisa Nguyen Quang Do {Lisa Nguyen Quang Do Dblpbidxbgaa}; Michael Eichberg {Michael Eichberg Dblpggxdibi}; Eric Bodden {Eric Bodden Dblpjexfhee}
+On the unsoundness of static analysis for Android GUIs | Yan Wang {Yan Wang Dblpfjxccch}; Hailong Zhang {Hailong Zhang Dblpfjxcbfbyg}; Atanas Rountev {Atanas Rountev Dblpidxbebc}
+LifeJacket: verifying precise floating-point optimizations in LLVM | Andres Nötzli {Andres Nötzli Dblpbdbxecdb}; Fraser Brown {Fraser Brown Dblpbhhxifja}

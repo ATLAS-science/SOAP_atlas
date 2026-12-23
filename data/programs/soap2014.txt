@@ -1,0 +1,13 @@
+# SOAP 2014 (3rd SOAP), held with PLDI 2014
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Steven Arzt {Steven Arzt Dblpbdcxdebe} [organizer]; Raúl A. Santelices {Raúl A. Santelices Dblpdfxfbia} [organizer]
+@session Papers | 
+TS4J: a fluent interface for defining and computing typestate analyses | Eric Bodden {Eric Bodden Dblpjexfhee}
+A software product line for static analyses: the OPAL framework | Michael Eichberg {Michael Eichberg Dblpggxdibi}; Ben Hermann {Ben Hermann Dblpbehxhjhb}
+Dynamic slicing with soot | Arian Treffer {Arian Treffer Dblpdfxhjgj}; Matthias Uflacker {Matthias Uflacker Dblpidxgbbi}
+Explicit and symbolic techniques for fast and scalable points-to analysis | Edgar Pek {Edgar Pek Dblphgxeghb}; P. Madhusudan {P. Madhusudan Dblpmxpmadhusudan}
+Android taint flow analysis for app sets | William Klieber {William Klieber Dblpcbxicjg}; Lori Flynn {Lori Flynn Dblpbehxhjge}; Amar Bhosale {Amar Bhosale Dblpbehxhjga}; Limin Jia {Limin Jia Dblpijxbgbyb}; Lujo Bauer {Lujo Bauer Dblpdcxdeea}
+How to build the perfect Swiss army knife, and keep it sharp?: Challenges for the soot program-analysis framework in the light of past, current and future demands | Eric Bodden {Eric Bodden Dblpjexfhee}
+Large-scale configurable static analysis | Mayur Naik {Mayur Naik Dblpjcxghje}

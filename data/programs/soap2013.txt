@@ -1,0 +1,12 @@
+# SOAP 2013 (2nd SOAP), held with PLDI 2013
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Patrick Lam {Patrick Lam Dblplxpatricklam} [organizer]; Elena Sherman {Elena Sherman Dblpafxhcfb} [organizer]
+@session Papers | 
+Joogie: from Java through Jimple to Boogie | Stephan Arlt {Stephan Arlt Dblpggxbbegh}; Philipp Rümmer {Philipp Rümmer Dblphjxfgbb}; Martin Schäf {Martin Schäf Dblpebxhfag}
+OCSEGen: open components and systems environment generator | Oksana Tkachuk {Oksana Tkachuk Dblpiixegjf}
+DUA-forensics: a fine-grained dependence analysis and instrumentation framework based on Soot | Raúl A. Santelices {Raúl A. Santelices Dblpdfxfbia}; Yiji Zhang {Yiji Zhang Dblpbcexcgic}; Haipeng Cai {Haipeng Cai Dblpbbhxhagc}; Siyuan Jiang {Siyuan Jiang Dblpiexjjbi}
+Soot class loading in the rootbeer GPU compiler | Philip C. Pratt-Szeliga {Philip C. Pratt-Szeliga Dblpdexbbcfc}; Marc-André Laverdière {Marc-André Laverdière Dblpbfxbebj}; Ettore Merlo {Ettore Merlo Dblpehxeggh}; James W. Fawcett {James W. Fawcett Dblpdexbabj}; Roy D. Welch {Roy D. Welch Dblpagxdcbj}
+Numerical static analysis with Soot | Gianluca Amato {Gianluca Amato Dblpfdxchdh}; Simone Di Nardo Di Maio {Simone Di Nardo Di Maio Dblpbehxhjib}; Francesca Scozzari {Francesca Scozzari Dblpffxdjbe}
+Interprocedural data flow analysis in Soot using value contexts | Rohan Padhye {Rohan Padhye Dblpbcjxbede}; Uday P. Khedker {Uday P. Khedker Dblpkxudaypkhedker}

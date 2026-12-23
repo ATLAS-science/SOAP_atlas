@@ -1,0 +1,22 @@
+# Settings of the SOAP atlas. Read by tools/build_atlas.py.
+id: soap
+short: "SOAP"
+name: "International Workshop on the State Of the Art in Program Analysis"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SOAP_atlas
+site: https://atlas-science.github.io/SOAP_atlas/
+intro: >-
+  Every circle is a person who took part in SOAP, the International Workshop on the State Of the Art in Program Analysis:
+  a workshop on program analysis: tools that read a program and tell something about it without running it; until 2014 it was about programs in Java.
+  It has met with PLDI since 2012; only the seventh meeting, in 2018, was held with the conferences ISSTA and ECOOP.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/), the talks and other organizers from the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the meeting of 2018, and the invited talks of 2012 to 2019.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,163 @@
+# One row per programme item of SOAP. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		https://dblp.org/db/conf/pldi/
+2012	talk	Organizing committee	Eric Bodden [organizer]#94/5744;Laurie J. Hendren [organizer]#h/LaurieJHendren;Patrick Lam [organizer]#l/PatrickLam;Elena Sherman [organizer]#05/7251	https://dblp.org/db/conf/pldi/
+2012	session	Papers		https://dblp.org/db/conf/pldi/
+2012	paper	Inter-procedural data-flow analysis with IFDS/IDE and Soot	Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2012	paper	Rethinking Soot for summary-based whole-program analysis	Dacong Yan#51/8164;Guoqing Xu#90/8705;Atanas Rountev#83/1412	https://dblp.org/db/conf/pldi/
+2012	paper	Side-effect analysis with fast escape filter	Binxian Tao#147/7967;Ju Qian#43/6161;Xiaoyu Zhou#02/7568	https://dblp.org/db/conf/pldi/
+2012	paper	Soot-based implementation of a demand-driven reaching definitions analysis	Longwen Lu#04/11041;Cheng Zhang#82/6384;Jianjun Zhao#71/6948-1	https://dblp.org/db/conf/pldi/
+2012	paper	Dexpler: converting Android Dalvik bytecode to Jimple for static analysis with Soot	Alexandre Bartel#72/11467;Jacques Klein#k/JacquesKlein;Yves Le Traon#95/5206;Martin Monperrus#62/5292	https://dblp.org/db/conf/pldi/
+2012	paper	Program analysis and transformation for holistic optimization of database applications	Karthik Ramachandra#51/792-2;Ravindra Guravannavar#36/2633;S. Sudarshan#s/SSudarshan1	https://dblp.org/db/conf/pldi/
+2012	paper	Collection disjointness analysis	Hang Chu#64/10446;Patrick Lam#l/PatrickLam	https://dblp.org/db/conf/pldi/
+2012	paper	InvokeDynamic support in Soot	Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2013	session	Organizers		https://dblp.org/db/conf/pldi/
+2013	talk	Organizing committee	Patrick Lam [organizer]#l/PatrickLam;Elena Sherman [organizer]#05/7251	https://dblp.org/db/conf/pldi/
+2013	session	Papers		https://dblp.org/db/conf/pldi/
+2013	paper	Joogie: from Java through Jimple to Boogie	Stephan Arlt#66/11467;Philipp Rümmer#79/5611;Martin Schäf#41/7506	https://dblp.org/db/conf/pldi/
+2013	paper	OCSEGen: open components and systems environment generator	Oksana Tkachuk#88/4695	https://dblp.org/db/conf/pldi/
+2013	paper	DUA-forensics: a fine-grained dependence analysis and instrumentation framework based on Soot	Raúl A. Santelices#35/5180;Yiji Zhang#124/2682;Haipeng Cai#117/7062;Siyuan Jiang#84/9918	https://dblp.org/db/conf/pldi/
+2013	paper	Soot class loading in the rootbeer GPU compiler	Philip C. Pratt-Szeliga#34/11252;Marc-André Laverdière#15/1419;Ettore Merlo#47/4667;James W. Fawcett#34/1019;Roy D. Welch#06/3219	https://dblp.org/db/conf/pldi/
+2013	paper	Numerical static analysis with Soot	Gianluca Amato#53/2737;Simone Di Nardo Di Maio#147/7981;Francesca Scozzari#55/3914	https://dblp.org/db/conf/pldi/
+2013	paper	Interprocedural data flow analysis in Soot using value contexts	Rohan Padhye#129/1434;Uday P. Khedker#k/UdayPKhedker	https://dblp.org/db/conf/pldi/
+2014	session	Organizers		https://dblp.org/db/conf/pldi/
+2014	talk	Organizing committee	Steven Arzt [organizer]#132/3414;Raúl A. Santelices [organizer]#35/5180	https://dblp.org/db/conf/pldi/
+2014	session	Papers		https://dblp.org/db/conf/pldi/
+2014	paper	TS4J: a fluent interface for defining and computing typestate analyses	Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2014	paper	A software product line for static analyses: the OPAL framework	Michael Eichberg#66/3818;Ben Hermann#147/7971	https://dblp.org/db/conf/pldi/
+2014	paper	Dynamic slicing with soot	Arian Treffer#35/7969;Matthias Uflacker#83/6118	https://dblp.org/db/conf/pldi/
+2014	paper	Explicit and symbolic techniques for fast and scalable points-to analysis	Edgar Pek#76/4671;P. Madhusudan#m/PMadhusudan	https://dblp.org/db/conf/pldi/
+2014	paper	Android taint flow analysis for app sets	William Klieber#21/8296;Lori Flynn#147/7964;Amar Bhosale#147/7960;Limin Jia#89/161-1;Lujo Bauer#32/3440	https://dblp.org/db/conf/pldi/
+2014	paper	How to build the perfect Swiss army knife, and keep it sharp?: Challenges for the soot program-analysis framework in the light of past, current and future demands	Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2014	paper	Large-scale configurable static analysis	Mayur Naik#92/6794	https://dblp.org/db/conf/pldi/
+2015	session	Organizers		https://dblp.org/db/conf/pldi/
+2015	talk	Organizing committee	Anders Møller [organizer]#55/6739;Mayur Naik [organizer]#92/6794	https://dblp.org/db/conf/pldi/
+2015	session	Papers		https://dblp.org/db/conf/pldi/
+2015	paper	Using targeted symbolic execution for reducing false-positives in dataflow analysis	Steven Arzt#132/3414;Siegfried Rasthofer#119/1650;Robert Hahn#17/4593;Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2015	paper	Understanding caller-sensitive method vulnerabilities: a class of access control vulnerabilities in the Java platform	Cristina Cifuentes#94/309;Andrew Gross#164/1430;Nathan Keynes#29/6335	https://dblp.org/db/conf/pldi/
+2015	paper	Combining type-analysis with points-to analysis for analyzing Java library source-code	Nicholas Allen#160/7757;Padmanabhan Krishnan#02/2100;Bernhard Scholz#35/2834	https://dblp.org/db/conf/pldi/
+2015	paper	Droidel: a general approach to Android framework modeling	Sam Blackshear#86/8008;Alexandra Gendreau#236/5333;Bor-Yuh Evan Chang#68/6029	https://dblp.org/db/conf/pldi/
+2015	paper	Design your analysis: a case study on implementation reusability of data-flow functions	Johannes Lerch#128/5813;Ben Hermann#147/7971	https://dblp.org/db/conf/pldi/
+2016	session	Organizers		https://dblp.org/db/conf/pldi/
+2016	talk	Organizing committee	Charles Zhang [organizer]#51/7008;Xavier Rival [organizer]#r/XavierRival	https://dblp.org/db/conf/pldi/
+2016	session	Papers		https://dblp.org/db/conf/pldi/
+2016	paper	Towards cross-platform cross-language analysis with soot	Steven Arzt#132/3414;Tobias Kussmaul#183/1613;Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2016	paper	Iceberg: a tool for static analysis of Java critical sections	Michael D. Shah#183/1576;Samuel Z. Guyer#43/228	https://dblp.org/db/conf/pldi/
+2016	paper	Toward an automated benchmark management system	Lisa Nguyen Quang Do#183/1600;Michael Eichberg#66/3818;Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2016	paper	On the unsoundness of static analysis for Android GUIs	Yan Wang#59/2227;Hailong Zhang#59/2151-6;Atanas Rountev#83/1412	https://dblp.org/db/conf/pldi/
+2016	paper	LifeJacket: verifying precise floating-point optimizations in LLVM	Andres Nötzli#131/4231;Fraser Brown#177/8590	https://dblp.org/db/conf/pldi/
+2017	session	Organizers		https://dblp.org/db/conf/pldi/
+2017	talk	Organizing committee	Karim Ali [organizer]#22/7271-1;Cristina Cifuentes [organizer]#94/309	https://dblp.org/db/conf/pldi/
+2017	session	Papers		https://dblp.org/db/conf/pldi/
+2017	paper	Revisiting recency abstraction for JavaScript: towards an intuitive, compositional, and efficient heap abstraction	Jihyeok Park#144/4242;Xavier Rival#r/XavierRival;Sukyoung Ryu#03/2760	https://dblp.org/db/conf/pldi/
+2017	paper	A Datalog model of must-alias analysis	George Balatsouras#136/1051;Kostas Ferles#202/1679;George Kastrinis#55/11441;Yannis Smaragdakis#s/YSmaragdakis	https://dblp.org/db/conf/pldi/
+2017	paper	An efficient tunable selective points-to analysis for large codebases	Behnaz Hassanshahi#133/8740;Raghavendra Kagalavadi Ramesh#08/3738;Padmanabhan Krishnan#02/2100;Bernhard Scholz#35/2834;Yi Lu#l/YiLu3	https://dblp.org/db/conf/pldi/
+2017	paper	SootKeeper: runtime reusability for modular static analysis	Florian Kübler#200/7258;Patrick Müller#116/7925;Ben Hermann#147/7971	https://dblp.org/db/conf/pldi/
+2017	paper	Porting doop to Soufflé: a tale of inter-engine portability for Datalog-based analyses	Tony Antoniadis#205/6620;Konstantinos Triantafyllou#205/6558;Yannis Smaragdakis#s/YSmaragdakis	https://dblp.org/db/conf/pldi/
+2017	paper	Systematic approaches for increasing soundness and precision of static analyzers	Esben Sparre Andreasen#143/2610;Anders Møller#55/6739;Benjamin Barslev Nielsen#205/6706	https://dblp.org/db/conf/pldi/
+2017	paper	On the construction of soundness oracles	Jens Dietrich#82/2970;Li Sui#93/2145;Shawn Rasheed#201/7960;Amjed Tahir#29/11095	https://dblp.org/db/conf/pldi/
+2017	paper	Hermes: assessment and creation of effective test corpora	Michael Reif#167/7837;Michael Eichberg#66/3818;Ben Hermann#147/7971;Mira Mezini#m/MiraMezini	https://dblp.org/db/conf/pldi/
+2019	session	Organizers		https://dblp.org/db/conf/pldi/
+2019	talk	Organizing committee	Neville Grech [organizer]#62/9116;Thierry Lavoie [organizer]#61/7675	https://dblp.org/db/conf/pldi/
+2019	session	Papers		https://dblp.org/db/conf/pldi/
+2019	paper	Adventures in commercial-grade static analysis (keynote)	Simon Goldsmith#77/6137	https://dblp.org/db/conf/pldi/
+2019	paper	Fixpoint reuse for incremental JavaScript analysis	Lawton Nichols#167/0174;Mehmet Emre#168/0525;Ben Hardekopf#89/4824	https://dblp.org/db/conf/pldi/
+2019	paper	Know your analysis: how instrumentation aids understanding static analysis	Philipp Dominik Schubert#238/3063;Richard Leer#242/9589;Ben Hermann#147/7971;Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2019	paper	SootDiff: bytecode comparison across different Java compilers	Andreas Dann#196/7895;Ben Hermann#147/7971;Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2019	paper	Modernizing parsing tools: parsing and analysis with object-oriented programming	Steven O'Hara#14/9868;Rocky Slavin#122/4787	https://dblp.org/db/conf/pldi/
+2019	paper	Commit-time incremental analysis	Padmanabhan Krishnan#02/2100;Rebecca O'Donoghue#206/1990;Nicholas Allen#160/7757;Yi Lu#l/YiLu3	https://dblp.org/db/conf/pldi/
+2019	paper	Program analysis for process migration	Buse Yilmaz#37/8981;Ilyas Turimbetov#242/9591;Didem Unat#96/2997	https://dblp.org/db/conf/pldi/
+2019	paper	MetaDL: analysing Datalog in Datalog	Alexandru Dura#242/9590;Hampus Balldin#242/9593;Christoph Reichenbach#98/4527	https://dblp.org/db/conf/pldi/
+2020	session	Organizers		https://dblp.org/db/conf/pldi/
+2020	talk	Organizing committee	Paddy Krishnan [organizer]#232/9716;Christoph Reichenbach [organizer]#98/4527	https://dblp.org/db/conf/pldi/
+2020	session	Papers		https://dblp.org/db/conf/pldi/
+2020	paper	Formal reasoning and the hacker way (keynote)	Peter W. O'Hearn#o/PeterWOHearn	https://dblp.org/db/conf/pldi/
+2020	paper	TACAI: an intermediate representation based on abstract interpretation	Michael Reif#167/7837;Florian Kübler#200/7258;Dominik Helm#200/7210;Ben Hermann#147/7971;Michael Eichberg#66/3818;Mira Mezini#m/MiraMezini	https://dblp.org/db/conf/pldi/
+2020	paper	Value and allocation sensitivity in static Python analyses	Raphaël Monat#193/0780;Abdelraouf Ouadjaout#17/2097;Antoine Miné#68/1479	https://dblp.org/db/conf/pldi/
+2020	paper	Explaining bug provenance with trace witnesses	Jixiang Shen#136/9382;Xi Wu#37/4465-5;Neville Grech#62/9116;Bernhard Scholz#35/2834;Yannis Smaragdakis#s/YSmaragdakis	https://dblp.org/db/conf/pldi/
+2021	session	Organizers		https://dblp.org/db/conf/pldi/
+2021	talk	Organizing committee	Lisa Nguyen Quang Do [organizer]#183/1600;Caterina Urban [organizer]#130/9842	https://dblp.org/db/conf/pldi/
+2021	session	Papers		https://dblp.org/db/conf/pldi/
+2021	paper	Static analysis for dummies: experiencing LiSA	Pietro Ferrara#26/3503;Luca Negrini#266/7746-1;Vincenzo Arceri#195/5878;Agostino Cortesi#c/ACortesi	https://dblp.org/db/conf/pldi/
+2021	paper	Security and quality: two sides of the same coin?	Steven Arzt#132/3414	https://dblp.org/db/conf/pldi/
+2021	paper	Program analysis for reversible languages	Niklas Deworetzki#295/6131;Uwe Meyer#70/6536-3	https://dblp.org/db/conf/pldi/
+2021	paper	PerfLens: a data-driven performance bug detection and fix platform	Spandan Garg#295/6066;Roshanak Zilouchian Moghaddam#86/914;Neel Sundaresan#s/NeelSundaresan;Chen Wu#78/3213	https://dblp.org/db/conf/pldi/
+2021	paper	Weldr: fusing binaries for simplified analysis	Alexander Heinricher#295/6004;Ryan Williams#202/1974;Ava Klingbeil#295/5546;Alex Jordan#274/7243	https://dblp.org/db/conf/pldi/
+2021	paper	Multi-language static code analysis on the LARA framework	Gil Teixeira#295/5612;João Bispo#80/6802;Filipe F. Correia#25/7717	https://dblp.org/db/conf/pldi/
+2021	paper	Serialization-aware call graph construction	Joanna C. S. Santos#115/4772;Reese A. Jones#295/5520;Chinomso Ashiogwu#295/5942;Mehdi Mirakhorli#31/1403	https://dblp.org/db/conf/pldi/
+2021	paper	Scalable string analysis: an experience report	Kostyantyn Vorobyov#84/11465;Yang Zhao#50/2082;Padmanabhan Krishnan#02/2100	https://dblp.org/db/conf/pldi/
+2022	session	Organizers		https://pldi22.sigplan.org/home/SOAP-2022
+2022	talk	Organizing committee	Laure Gonnord [organizer]#28/3884;Laura Titolo [organizer]#34/9881	https://pldi22.sigplan.org/home/SOAP-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/SOAP-2022
+2022	keynote	Program Analysis for the Optimization and Verification of (Ethereum) Smart Contracts	Elvira Albert#a/ElviraAlbert	https://pldi22.sigplan.org/home/SOAP-2022
+2022	keynote	Static Analysis for Data Scientists	Caterina Urban#130/9842	https://pldi22.sigplan.org/home/SOAP-2022
+2022	keynote	Using static analysis to scale security at Meta	Francesco Logozzo#92/3	https://pldi22.sigplan.org/home/SOAP-2022
+2022	session	Papers		https://pldi22.sigplan.org/home/SOAP-2022
+2022	paper	BinFPE: accurate floating-point exception detection for GPU applications	Ignacio Laguna#78/5302;Xinyi Li#139/4257;Ganesh Gopalakrishnan#g/GGopalakrishnan	https://dblp.org/db/conf/pldi/
+2022	paper	Modeling code manipulation in JIT compilers	HeuiChan Lim#256/9535;Xiyu Kang#306/8617;Saumya Debray#d/SKDebray	https://dblp.org/db/conf/pldi/
+2022	paper	Statically detecting data leakages in data science code	Pavle Subotic#124/8970;Uros Bojanic#322/4784;Milan Stojic#304/3336	https://dblp.org/db/conf/pldi/
+2022	paper	Ensuring determinism in blockchain software with GoLiSA: an industrial experience report	Luca Olivieri#232/4533;Fabio Tagliaferro#301/9729;Vincenzo Arceri#195/5878;Marco Ruaro#322/4783;Luca Negrini#266/7746-1;Agostino Cortesi#c/ACortesi;Pietro Ferrara#26/3503;Fausto Spoto#21/1969;Enrico Talin#322/4790	https://dblp.org/db/conf/pldi/
+2022	paper	ADA: a tool for visualizing the architectural overview of open-source repositories	Md Rakib Hossain Misu#215/7735;Aleksandar Sasa Janjanin#322/4788;Zhiqiang Bian#66/2257;Valentin-Sebastian Burlacu#322/4787;Naum Anteski#322/4786	https://dblp.org/db/conf/pldi/
+2022	paper	Abstract interpretation of Michelson smart-contracts	Guillaume Bau#322/4785;Antoine Miné#68/1479;Vincent Botbol#130/0406;Mehdi Bouaziz#121/1561	https://dblp.org/db/conf/pldi/
+2022	paper	Towards an implementation of differential dynamic logic in PVS	J. Tanner Slagel#195/5524;César A. Muñoz#26/2079;Swee Balachandran#204/3636;Mariano M. Moscato#83/4408;Aaron Dutle#122/3079;Paolo Masci#96/5404;Lauren M. White#353/9554	https://dblp.org/db/conf/pldi/
+2023	session	Organizers		https://pldi23.sigplan.org/home/SOAP-2023
+2023	talk	Organizing committee	Pietro Ferrara [organizer]#26/3503;Liana Hadarean [organizer]#09/9862	https://pldi23.sigplan.org/home/SOAP-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/SOAP-2023
+2023	keynote	Sound and Precise Static Analysis using a generalization of Static Single Assignment and Value Numbering	Tucker Taft#	https://pldi23.sigplan.org/home/SOAP-2023
+2023	keynote	Flux: Refinement types for Rust	Ranjit Jhala#47/4244	https://pldi23.sigplan.org/home/SOAP-2023
+2023	keynote	Applications of Symbolic Execution	William Hallahan#208/7435	https://pldi23.sigplan.org/home/SOAP-2023
+2023	session	Papers		https://pldi23.sigplan.org/home/SOAP-2023
+2023	paper	Combining E-Graphs with Abstract Interpretation	Samuel Coward#273/6026;George A. Constantinides#38/1966;Theo Drane#23/10954	https://dblp.org/db/conf/pldi/
+2023	paper	Static Analysis of Data Transformations in Jupyter Notebooks	Luca Negrini#266/7746-1;Guruprerana Shabadi#349/1185;Caterina Urban#130/9842	https://dblp.org/db/conf/pldi/
+2023	paper	Speeding up Static Analysis with the Split Operator	Vincenzo Arceri#195/5878;Greta Dolcetti#349/1125;Enea Zaffanella#01/1396	https://dblp.org/db/conf/pldi/
+2023	paper	When Long Jumps Fall Short: Control-Flow Tracking and Misuse Detection for Non-local Jumps in C	Michael Schwarz#08/1117-7;Julian Erhard#261/1118;Vesal Vojdani#90/7226;Simmo Saan#288/1509;Helmut Seidl#s/HelmutSeidl	https://dblp.org/db/conf/pldi/
+2023	paper	HWASanIO: Detecting C/C++ Intra-object Overflows with Memory Shading	Konrad Hohentanner#313/4316;Florian Kasten#349/1248;Lukas Auer#52/3682	https://dblp.org/db/conf/pldi/
+2023	paper	Extensible and Scalable Architecture for Hybrid Analysis	Marc Miltenberger#182/4728;Steven Arzt#132/3414	https://dblp.org/db/conf/pldi/
+2023	paper	User-Assisted Code Query Optimization	Ben Liblit#l/BenLiblit;Yingjun Lyu#167/7867;Rajdeep Mukherjee#124/3803;Omer Tripp#08/7062;Yanjun Wang#52/5086-5	https://dblp.org/db/conf/pldi/
+2023	paper	Completeness Thresholds for Memory Safety of Array Traversing Programs	Tobias Reinhard#72/1598;Justus Fasse#310/9493;Bart Jacobs#j/BartJacobs2	https://dblp.org/db/conf/pldi/
+2023	paper	Crosys: Cross Architectural Dynamic Analysis	Sangrok Lee#56/6112;Jieun Lee#64/4869;Jaeyong Ko#152/5367;Jaewoo Shim#194/3237	https://dblp.org/db/conf/pldi/
+2023	paper	RaceInjector: Injecting Races to Evaluate and Learn Dynamic Race Detection Algorithms	Michael Wang#08/1682;Shashank Srikant#52/8772;Malavika Samak#141/0429;Una-May O'Reilly#o/UnaMayOReilly	https://dblp.org/db/conf/pldi/
+2024	session	Organizers		https://pldi24.sigplan.org/home/SOAP-2024
+2024	talk	Organizing committee	Raphaël Monat [organizer]#193/0780;Cindy Rubio-González [organizer]#69/495	https://pldi24.sigplan.org/home/SOAP-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/SOAP-2024
+2024	keynote	Recent Advances in Floating-point (Static) Analyses	Eva Darulova#75/10322	https://pldi24.sigplan.org/home/SOAP-2024
+2024	keynote	Challenges and Opportunities in Program Analysis for JavaScript	Anders Møller#55/6739	https://pldi24.sigplan.org/home/SOAP-2024
+2024	keynote	Lightweight Resource Leak Verification and Inference	Manu Sridharan#83/2559	https://pldi24.sigplan.org/home/SOAP-2024
+2024	session	Papers		https://pldi24.sigplan.org/home/SOAP-2024
+2024	paper	Dr Wenowdis: Specializing Dynamic Language C Extensions using Type Information	Maxwell Bernstein#371/9209;Carl Friedrich Bolz-Tereick#50/2706	https://dblp.org/db/conf/soap-ws/
+2024	paper	Interleaving Static Analysis and LLM Prompting	Patrick J. Chapman#378/4493;Cindy Rubio-González#69/495;Aditya V. Thakur#68/1945	https://dblp.org/db/conf/soap-ws/
+2024	paper	A Better Approximation for Interleaved Dyck Reachability	Giovanna Kobus Conrado#344/0596;Andreas Pavlogiannis#47/8037	https://dblp.org/db/conf/soap-ws/
+2024	paper	Interactive Source-to-Source Optimizations Validated using Static Resource Analysis	Guillaume Bertholon#248/3193;Arthur Charguéraud#55/5002;Thomas Koehler#09/1281-5;Begatim Bytyqi#378/3854;Damien Rouhling#155/9900	https://dblp.org/db/conf/soap-ws/
+2024	paper	When to Stop Going Down the Rabbit Hole: Taming Context-Sensitivity on the Fly	Julian Erhard#261/1118;Johanna Franziska Schinabeck#378/3994;Michael Schwarz#08/1117-7;Helmut Seidl#s/HelmutSeidl	https://dblp.org/db/conf/soap-ws/
+2024	paper	ValBench: Benchmarking Exact Value Analysis	Marc Miltenberger#182/4728;Steven Arzt#132/3414	https://dblp.org/db/conf/soap-ws/
+2024	paper	Static Analysis for Transitioning to CHERI C/C++	Irina Dudina#121/0285;Ian Stark#08/3395	https://dblp.org/db/conf/soap-ws/
+2024	paper	Misconceptions about Loops in C	Martin Brain#25/2814;Mahdi Malkawi#378/5571	https://dblp.org/db/conf/soap-ws/
+2025	session	Organizers		https://pldi25.sigplan.org/home/SOAP-2025
+2025	talk	Organizing committee	Kihong Heo [organizer]#17/11515;Luca Negrini [organizer]#266/7746-1	https://pldi25.sigplan.org/home/SOAP-2025
+2025	session	Programme		https://pldi25.sigplan.org/home/SOAP-2025
+2025	keynote	The MemCAD static analyser: shape, value and collection abstraction and application to OS verification	Xavier Rival#r/XavierRival	https://pldi25.sigplan.org/home/SOAP-2025
+2025	keynote	Static Analysis from Code Graphs to Neural Networks	Yulei Sui#58/10567	https://pldi25.sigplan.org/home/SOAP-2025
+2025	keynote	Building X-Ray for enterprise-scale software	Charles Zhang#51/7008-1	https://pldi25.sigplan.org/home/SOAP-2025
+2025	session	Papers		https://pldi25.sigplan.org/home/SOAP-2025
+2025	paper	Beyond Affine Loops: A Geometric Approach to Program Synthesis	Erdenebayar Bayarmagnai#377/7350;Fatemeh Mohammadi#05/10466;Rémi Prébet#229/5091	https://dblp.org/db/conf/soap-ws/
+2025	paper	Optimizing Type Migration for LLM-Based C-to-Rust Translation: A Data Flow Graph Approach	Qingxiao Xu#341/7091;Jeff Huang#68/4706-1	https://dblp.org/db/conf/soap-ws/
+2025	paper	Compositional Static Callgraph Reachability Analysis for WhatsApp Android App Health	Ákos Hajdu#150/7817;Roman Lee#407/3886;Gavin Weng#407/3670;Nilesh Agrawal#214/2888;Jérémy Dubreil#39/7447	https://dblp.org/db/conf/soap-ws/
+2025	paper	Towards Bit-Level Dominance Preserving Quantization of Neural Classifiers	Dorra Ben Khalifa#264/2592;Matthieu Martel#82/3734	https://dblp.org/db/conf/soap-ws/
+2025	paper	Universal High-Performance CFL-Reachability via Matrix Multiplication	Ilia Muravev#367/3883;Semyon V. Grigorev#181/9903	https://dblp.org/db/conf/soap-ws/
+2025	paper	Scalable Language Agnostic Taint Tracking using Explicit Data Dependencies	Sedick David Baker Effendi#268/0450;Xavier Pinho#358/4724;Andrei Michael Dreyer#351/2680;Fabian Yamaguchi#66/11094	https://dblp.org/db/conf/soap-ws/
+2025	paper	Pick Your Call Graphs Well: On Scaling IFDS-Based Data-Flow Analyses	Kadiray Karakaya#288/1061;Palaniappan Muthuraman#407/4249;Eric Bodden#94/5744	https://dblp.org/db/conf/soap-ws/
+2026	session	Organizers		https://pldi26.sigplan.org/home/SOAP-2026
+2026	talk	Organizing committee	Yue Li [organizer]#61/500-6;Debasmita Lohar [organizer]#175/2238	https://pldi26.sigplan.org/home/SOAP-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/SOAP-2026
+2026	keynote	How Context-Sensitive Static Analysis Led to the Best Smart Contract Decompiler	Yannis Smaragdakis#s/YSmaragdakis	https://pldi26.sigplan.org/home/SOAP-2026
+2026	keynote	Compositional Data-Flow Analysis at Industrial Scale	Michael Emmi#76/5819	https://pldi26.sigplan.org/home/SOAP-2026
+2026	keynote	Compiler-assisted Translation Validation	Qirun Zhang#18/8523	https://pldi26.sigplan.org/home/SOAP-2026
+2026	session	Papers		https://pldi26.sigplan.org/home/SOAP-2026
+2026	paper	Exploring Locally Bounded Translation Validation	Alborz Jelvani#316/9940;Richard P. Martin#55/3942;Santosh Nagarakatte#57/1735	https://dblp.org/db/conf/soap-ws/
+2026	paper	Ravencheck: Effectively-Propositional Reasoning for Rust	Kunha Kim#438/7224;Nicholas V. Lewchenko#210/6402;Bor-Yuh Evan Chang#68/6029;Gowtham Kaki#154/2269	https://dblp.org/db/conf/soap-ws/
+2026	paper	Compile-Time Java Stream Fusion via mapMulti	Yegor Bugayenko#17/7086;Maxim Trunnikov#436/9765;Vladimir Zakharov#48/7919	https://dblp.org/db/conf/soap-ws/
+2026	paper	Conditional Execution of Transpiler Passes Based on Per-Script Feature Detection	Rishipal Singh Bhatia#432/5893	https://dblp.org/db/conf/soap-ws/
+2026	paper	Scaling Static Code Analysis Adoption at WhatsApp iOS	Ákos Hajdu#150/7817;Jorge Mendez#368/6945;Sander van Valkenburg#438/7201;Artem Kupriianets#438/7338;Matteo Marescotti#168/1149;Dulma Churchill#438/7177;Sopot Cela#376/7938	https://dblp.org/db/conf/soap-ws/
+2026	paper	On the Effectiveness of Modular Testing in EvoSuite	Elizabeth Dinella#214/8020	https://dblp.org/db/conf/soap-ws/
+2026	paper	LLM-Integrated Declarative Program Analysis	Sara Baradaran#322/9277;Amirmohammad Nazari#362/5827;Mukund Raghothaman#03/10548	https://dblp.org/db/conf/soap-ws/
+2026	paper	Detecting Data Leaks in Multi-user LLM Apps via Automated User-Scoped Taint Analysis	Sanjib Kumar Sen#438/7327;Bozhen Liu#220/9224	https://dblp.org/db/conf/soap-ws/

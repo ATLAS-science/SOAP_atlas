@@ -1,0 +1,14 @@
+# SOAP 2012 (1st SOAP), held with PLDI 2012
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Eric Bodden {Eric Bodden Dblpjexfhee} [organizer]; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren} [organizer]; Patrick Lam {Patrick Lam Dblplxpatricklam} [organizer]; Elena Sherman {Elena Sherman Dblpafxhcfb} [organizer]
+@session Papers | 
+Inter-procedural data-flow analysis with IFDS/IDE and Soot | Eric Bodden {Eric Bodden Dblpjexfhee}
+Rethinking Soot for summary-based whole-program analysis | Dacong Yan {Dacong Yan Dblpfbxibge}; Guoqing Xu {Guoqing Xu Dblpjaxihaf}; Atanas Rountev {Atanas Rountev Dblpidxbebc}
+Side-effect analysis with fast escape filter | Binxian Tao {Binxian Tao Dblpbehxhjgh}; Ju Qian {Ju Qian Dblpedxgbgb}; Xiaoyu Zhou {Xiaoyu Zhou Dblpacxhfgi}
+Soot-based implementation of a demand-driven reaching definitions analysis | Longwen Lu {Longwen Lu Dblpaexbbaeb}; Cheng Zhang {Cheng Zhang Dblpicxgdie}; Jianjun Zhao {Jianjun Zhao Dblphbxgjeiyb}
+Dexpler: converting Android Dalvik bytecode to Jimple for static analysis with Soot | Alexandre Bartel {Alexandre Bartel Dblphcxbbegh}; Jacques Klein {Jacques Klein Dblpkxjacquesklein}; Yves Le Traon {Yves Le Traon Dblpjfxfcag}; Martin Monperrus {Martin Monperrus Dblpgcxfcjc}
+Program analysis and transformation for holistic optimization of database applications | Karthik Ramachandra {Karthik Ramachandra Dblpfbxhjcyc}; Ravindra Guravannavar {Ravindra Guravannavar Dblpdgxcgdd}; S. Sudarshan {S. Sudarshan Dblpsxssudarshanb}
+Collection disjointness analysis | Hang Chu {Hang Chu Dblpgexbaeeg}; Patrick Lam {Patrick Lam Dblplxpatricklam}
+InvokeDynamic support in Soot | Eric Bodden {Eric Bodden Dblpjexfhee}

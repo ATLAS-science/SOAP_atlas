@@ -1,0 +1,14 @@
+# SOAP 2019 (8th SOAP), held with PLDI 2019
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Neville Grech {Neville Grech Dblpgcxjbbg} [organizer]; Thierry Lavoie {Thierry Lavoie Dblpgbxhghf} [organizer]
+@session Papers | 
+Adventures in commercial-grade static analysis (keynote) | Simon Goldsmith {Simon Goldsmith Dblphhxgbdh}
+Fixpoint reuse for incremental JavaScript analysis | Lawton Nichols {Lawton Nichols Dblpbghxabhe}; Mehmet Emre {Mehmet Emre Dblpbgixafcf}; Ben Hardekopf {Ben Hardekopf Dblpijxeice}
+Know your analysis: how instrumentation aids understanding static analysis | Philipp Dominik Schubert {Philipp Dominik Schubert Dblpcdixdagd}; Richard Leer {Richard Leer Dblpcecxjfij}; Ben Hermann {Ben Hermann Dblpbehxhjhb}; Eric Bodden {Eric Bodden Dblpjexfhee}
+SootDiff: bytecode comparison across different Java compilers | Andreas Dann {Andreas Dann Dblpbjgxhijf}; Ben Hermann {Ben Hermann Dblpbehxhjhb}; Eric Bodden {Eric Bodden Dblpjexfhee}
+Modernizing parsing tools: parsing and analysis with object-oriented programming | Steven O'Hara {Steven O'Hara Dblpbexjigi}; Rocky Slavin {Rocky Slavin Dblpbccxehih}
+Commit-time incremental analysis | Padmanabhan Krishnan {Padmanabhan Krishnan Dblpacxcbaa}; Rebecca O'Donoghue {Rebecca O'Donoghue Dblpcagxbjja}; Nicholas Allen {Nicholas Allen Dblpbgaxhhfh}; Yi Lu {Yi Lu Dblplxyilud}
+Program analysis for process migration | Buse Yilmaz {Buse Yilmaz Dblpdhxijib}; Ilyas Turimbetov {Ilyas Turimbetov Dblpcecxjfjb}; Didem Unat {Didem Unat Dblpjgxcjjh}
+MetaDL: analysing Datalog in Datalog | Alexandru Dura {Alexandru Dura Dblpcecxjfja}; Hampus Balldin {Hampus Balldin Dblpcecxjfjd}; Christoph Reichenbach {Christoph Reichenbach Dblpjixefch}

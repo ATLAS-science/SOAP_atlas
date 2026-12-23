@@ -1,0 +1,14 @@
+# SOAP 2021 (10th SOAP), held with PLDI 2021
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Lisa Nguyen Quang Do {Lisa Nguyen Quang Do Dblpbidxbgaa} [organizer]; Caterina Urban {Caterina Urban Dblpbdaxjiec} [organizer]
+@session Papers | 
+Static analysis for dummies: experiencing LiSA | Pietro Ferrara {Pietro Ferrara Dblpcgxdfad}; Luca Negrini {Luca Negrini Dblpcggxhhegyb}; Vincenzo Arceri {Vincenzo Arceri Dblpbjfxfihi}; Agostino Cortesi {Agostino Cortesi Dblpcxacortesi}
+Security and quality: two sides of the same coin? | Steven Arzt {Steven Arzt Dblpbdcxdebe}
+Program analysis for reversible languages | Niklas Deworetzki {Niklas Deworetzki Dblpcjfxgbdb}; Uwe Meyer {Uwe Meyer Dblphaxgfdgyd}
+PerfLens: a data-driven performance bug detection and fix platform | Spandan Garg {Spandan Garg Dblpcjfxgagg}; Roshanak Zilouchian Moghaddam {Roshanak Zilouchian Moghaddam Dblpigxjbe}; Neel Sundaresan {Neel Sundaresan Dblpsxneelsundaresan}; Chen Wu {Chen Wu Dblphixdcbd}
+Weldr: fusing binaries for simplified analysis | Alexander Heinricher {Alexander Heinricher Dblpcjfxgaae}; Ryan Williams {Ryan Williams Dblpcacxbjhe}; Ava Klingbeil {Ava Klingbeil Dblpcjfxffeg}; Alex Jordan {Alex Jordan Dblpchexhced}
+Multi-language static code analysis on the LARA framework | Gil Teixeira {Gil Teixeira Dblpcjfxfgbc}; João Bispo {João Bispo Dblpiaxgiac}; Filipe F. Correia {Filipe F. Correia Dblpcfxhhbh}
+Serialization-aware call graph construction | Joanna C. S. Santos {Joanna C. S. Santos Dblpbbfxehhc}; Reese A. Jones {Reese A. Jones Dblpcjfxffca}; Chinomso Ashiogwu {Chinomso Ashiogwu Dblpcjfxfjec}; Mehdi Mirakhorli {Mehdi Mirakhorli Dblpdbxbead}
+Scalable string analysis: an experience report | Kostyantyn Vorobyov {Kostyantyn Vorobyov Dblpiexbbegf}; Yang Zhao {Yang Zhao Dblpfaxcaic}; Padmanabhan Krishnan {Padmanabhan Krishnan Dblpacxcbaa}

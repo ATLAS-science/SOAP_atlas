@@ -1,0 +1,162 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Organizers,,,,soap2012.txt
+1,2012,talk,Organizing committee,Eric Bodden (organizer); Laurie J. Hendren (organizer); Patrick Lam (organizer); Elena Sherman (organizer),Organizers,,soap2012.txt
+1,2012,session,Papers,,,,soap2012.txt
+1,2012,paper,Inter-procedural data-flow analysis with IFDS/IDE and Soot,Eric Bodden,Papers,,soap2012.txt
+1,2012,paper,Rethinking Soot for summary-based whole-program analysis,Dacong Yan; Guoqing Xu; Atanas Rountev,Papers,,soap2012.txt
+1,2012,paper,Side-effect analysis with fast escape filter,Binxian Tao; Ju Qian; Xiaoyu Zhou,Papers,,soap2012.txt
+1,2012,paper,Soot-based implementation of a demand-driven reaching definitions analysis,Longwen Lu; Cheng Zhang; Jianjun Zhao,Papers,,soap2012.txt
+1,2012,paper,Dexpler: converting Android Dalvik bytecode to Jimple for static analysis with Soot,Alexandre Bartel; Jacques Klein; Yves Le Traon; Martin Monperrus,Papers,,soap2012.txt
+1,2012,paper,Program analysis and transformation for holistic optimization of database applications,Karthik Ramachandra; Ravindra Guravannavar; S. Sudarshan,Papers,,soap2012.txt
+1,2012,paper,Collection disjointness analysis,Hang Chu; Patrick Lam,Papers,,soap2012.txt
+1,2012,paper,InvokeDynamic support in Soot,Eric Bodden,Papers,,soap2012.txt
+2,2013,session,Organizers,,,,soap2013.txt
+2,2013,talk,Organizing committee,Patrick Lam (organizer); Elena Sherman (organizer),Organizers,,soap2013.txt
+2,2013,session,Papers,,,,soap2013.txt
+2,2013,paper,Joogie: from Java through Jimple to Boogie,Stephan Arlt; Philipp Rümmer; Martin Schäf,Papers,,soap2013.txt
+2,2013,paper,OCSEGen: open components and systems environment generator,Oksana Tkachuk,Papers,,soap2013.txt
+2,2013,paper,DUA-forensics: a fine-grained dependence analysis and instrumentation framework based on Soot,Raúl A. Santelices; Yiji Zhang; Haipeng Cai; Siyuan Jiang,Papers,,soap2013.txt
+2,2013,paper,Soot class loading in the rootbeer GPU compiler,Philip C. Pratt-Szeliga; Marc-André Laverdière; Ettore Merlo; James W. Fawcett; Roy D. Welch,Papers,,soap2013.txt
+2,2013,paper,Numerical static analysis with Soot,Gianluca Amato; Simone Di Nardo Di Maio; Francesca Scozzari,Papers,,soap2013.txt
+2,2013,paper,Interprocedural data flow analysis in Soot using value contexts,Rohan Padhye; Uday P. Khedker,Papers,,soap2013.txt
+3,2014,session,Organizers,,,,soap2014.txt
+3,2014,talk,Organizing committee,Steven Arzt (organizer); Raúl A. Santelices (organizer),Organizers,,soap2014.txt
+3,2014,session,Papers,,,,soap2014.txt
+3,2014,paper,TS4J: a fluent interface for defining and computing typestate analyses,Eric Bodden,Papers,,soap2014.txt
+3,2014,paper,A software product line for static analyses: the OPAL framework,Michael Eichberg; Ben Hermann,Papers,,soap2014.txt
+3,2014,paper,Dynamic slicing with soot,Arian Treffer; Matthias Uflacker,Papers,,soap2014.txt
+3,2014,paper,Explicit and symbolic techniques for fast and scalable points-to analysis,Edgar Pek; P. Madhusudan,Papers,,soap2014.txt
+3,2014,paper,Android taint flow analysis for app sets,William Klieber; Lori Flynn; Amar Bhosale; Limin Jia; Lujo Bauer,Papers,,soap2014.txt
+3,2014,paper,"How to build the perfect Swiss army knife, and keep it sharp?: Challenges for the soot program-analysis framework in the light of past, current and future demands",Eric Bodden,Papers,,soap2014.txt
+3,2014,paper,Large-scale configurable static analysis,Mayur Naik,Papers,,soap2014.txt
+4,2015,session,Organizers,,,,soap2015.txt
+4,2015,talk,Organizing committee,Anders Møller (organizer); Mayur Naik (organizer),Organizers,,soap2015.txt
+4,2015,session,Papers,,,,soap2015.txt
+4,2015,paper,Using targeted symbolic execution for reducing false-positives in dataflow analysis,Steven Arzt; Siegfried Rasthofer; Robert Hahn; Eric Bodden,Papers,,soap2015.txt
+4,2015,paper,Understanding caller-sensitive method vulnerabilities: a class of access control vulnerabilities in the Java platform,Cristina Cifuentes; Andrew Gross; Nathan Keynes,Papers,,soap2015.txt
+4,2015,paper,Combining type-analysis with points-to analysis for analyzing Java library source-code,Nicholas Allen; Padmanabhan Krishnan; Bernhard Scholz,Papers,,soap2015.txt
+4,2015,paper,Droidel: a general approach to Android framework modeling,Sam Blackshear; Alexandra Gendreau; Bor-Yuh Evan Chang,Papers,,soap2015.txt
+4,2015,paper,Design your analysis: a case study on implementation reusability of data-flow functions,Johannes Lerch; Ben Hermann,Papers,,soap2015.txt
+5,2016,session,Organizers,,,,soap2016.txt
+5,2016,talk,Organizing committee,Charles Zhang (organizer); Xavier Rival (organizer),Organizers,,soap2016.txt
+5,2016,session,Papers,,,,soap2016.txt
+5,2016,paper,Towards cross-platform cross-language analysis with soot,Steven Arzt; Tobias Kussmaul; Eric Bodden,Papers,,soap2016.txt
+5,2016,paper,Iceberg: a tool for static analysis of Java critical sections,Michael D. Shah; Samuel Z. Guyer,Papers,,soap2016.txt
+5,2016,paper,Toward an automated benchmark management system,Lisa Nguyen Quang Do; Michael Eichberg; Eric Bodden,Papers,,soap2016.txt
+5,2016,paper,On the unsoundness of static analysis for Android GUIs,Yan Wang; Hailong Zhang; Atanas Rountev,Papers,,soap2016.txt
+5,2016,paper,LifeJacket: verifying precise floating-point optimizations in LLVM,Andres Nötzli; Fraser Brown,Papers,,soap2016.txt
+6,2017,session,Organizers,,,,soap2017.txt
+6,2017,talk,Organizing committee,Karim Ali (organizer); Cristina Cifuentes (organizer),Organizers,,soap2017.txt
+6,2017,session,Papers,,,,soap2017.txt
+6,2017,paper,"Revisiting recency abstraction for JavaScript: towards an intuitive, compositional, and efficient heap abstraction",Jihyeok Park; Xavier Rival; Sukyoung Ryu,Papers,,soap2017.txt
+6,2017,paper,A Datalog model of must-alias analysis,George Balatsouras; Kostas Ferles; George Kastrinis; Yannis Smaragdakis,Papers,,soap2017.txt
+6,2017,paper,An efficient tunable selective points-to analysis for large codebases,Behnaz Hassanshahi; Raghavendra Kagalavadi Ramesh; Padmanabhan Krishnan; Bernhard Scholz; Yi Lu,Papers,,soap2017.txt
+6,2017,paper,SootKeeper: runtime reusability for modular static analysis,Florian Kübler; Patrick Müller; Ben Hermann,Papers,,soap2017.txt
+6,2017,paper,Porting doop to Soufflé: a tale of inter-engine portability for Datalog-based analyses,Tony Antoniadis; Konstantinos Triantafyllou; Yannis Smaragdakis,Papers,,soap2017.txt
+6,2017,paper,Systematic approaches for increasing soundness and precision of static analyzers,Esben Sparre Andreasen; Anders Møller; Benjamin Barslev Nielsen,Papers,,soap2017.txt
+6,2017,paper,On the construction of soundness oracles,Jens Dietrich; Li Sui; Shawn Rasheed; Amjed Tahir,Papers,,soap2017.txt
+6,2017,paper,Hermes: assessment and creation of effective test corpora,Michael Reif; Michael Eichberg; Ben Hermann; Mira Mezini,Papers,,soap2017.txt
+7,2019,session,Organizers,,,,soap2019.txt
+7,2019,talk,Organizing committee,Neville Grech (organizer); Thierry Lavoie (organizer),Organizers,,soap2019.txt
+7,2019,session,Papers,,,,soap2019.txt
+7,2019,paper,Adventures in commercial-grade static analysis (keynote),Simon Goldsmith,Papers,,soap2019.txt
+7,2019,paper,Fixpoint reuse for incremental JavaScript analysis,Lawton Nichols; Mehmet Emre; Ben Hardekopf,Papers,,soap2019.txt
+7,2019,paper,Know your analysis: how instrumentation aids understanding static analysis,Philipp Dominik Schubert; Richard Leer; Ben Hermann; Eric Bodden,Papers,,soap2019.txt
+7,2019,paper,SootDiff: bytecode comparison across different Java compilers,Andreas Dann; Ben Hermann; Eric Bodden,Papers,,soap2019.txt
+7,2019,paper,Modernizing parsing tools: parsing and analysis with object-oriented programming,Steven O'Hara; Rocky Slavin,Papers,,soap2019.txt
+7,2019,paper,Commit-time incremental analysis,Padmanabhan Krishnan; Rebecca O'Donoghue; Nicholas Allen; Yi Lu,Papers,,soap2019.txt
+7,2019,paper,Program analysis for process migration,Buse Yilmaz; Ilyas Turimbetov; Didem Unat,Papers,,soap2019.txt
+7,2019,paper,MetaDL: analysing Datalog in Datalog,Alexandru Dura; Hampus Balldin; Christoph Reichenbach,Papers,,soap2019.txt
+8,2020,session,Organizers,,,,soap2020.txt
+8,2020,talk,Organizing committee,Paddy Krishnan (organizer); Christoph Reichenbach (organizer),Organizers,,soap2020.txt
+8,2020,session,Papers,,,,soap2020.txt
+8,2020,paper,Formal reasoning and the hacker way (keynote),Peter W. O'Hearn,Papers,,soap2020.txt
+8,2020,paper,TACAI: an intermediate representation based on abstract interpretation,Michael Reif; Florian Kübler; Dominik Helm; Ben Hermann; Michael Eichberg; Mira Mezini,Papers,,soap2020.txt
+8,2020,paper,Value and allocation sensitivity in static Python analyses,Raphaël Monat; Abdelraouf Ouadjaout; Antoine Miné,Papers,,soap2020.txt
+8,2020,paper,Explaining bug provenance with trace witnesses,Jixiang Shen; Xi Wu; Neville Grech; Bernhard Scholz; Yannis Smaragdakis,Papers,,soap2020.txt
+9,2021,session,Organizers,,,,soap2021.txt
+9,2021,talk,Organizing committee,Lisa Nguyen Quang Do (organizer); Caterina Urban (organizer),Organizers,,soap2021.txt
+9,2021,session,Papers,,,,soap2021.txt
+9,2021,paper,Static analysis for dummies: experiencing LiSA,Pietro Ferrara; Luca Negrini; Vincenzo Arceri; Agostino Cortesi,Papers,,soap2021.txt
+9,2021,paper,Security and quality: two sides of the same coin?,Steven Arzt,Papers,,soap2021.txt
+9,2021,paper,Program analysis for reversible languages,Niklas Deworetzki; Uwe Meyer,Papers,,soap2021.txt
+9,2021,paper,PerfLens: a data-driven performance bug detection and fix platform,Spandan Garg; Roshanak Zilouchian Moghaddam; Neel Sundaresan; Chen Wu,Papers,,soap2021.txt
+9,2021,paper,Weldr: fusing binaries for simplified analysis,Alexander Heinricher; Ryan Williams; Ava Klingbeil; Alex Jordan,Papers,,soap2021.txt
+9,2021,paper,Multi-language static code analysis on the LARA framework,Gil Teixeira; João Bispo; Filipe F. Correia,Papers,,soap2021.txt
+9,2021,paper,Serialization-aware call graph construction,Joanna C. S. Santos; Reese A. Jones; Chinomso Ashiogwu; Mehdi Mirakhorli,Papers,,soap2021.txt
+9,2021,paper,Scalable string analysis: an experience report,Kostyantyn Vorobyov; Yang Zhao; Padmanabhan Krishnan,Papers,,soap2021.txt
+10,2022,session,Organizers,,,,soap2022.txt
+10,2022,talk,Organizing committee,Laure Gonnord (organizer); Laura Titolo (organizer),Organizers,,soap2022.txt
+10,2022,session,Programme,,,,soap2022.txt
+10,2022,keynote,Program Analysis for the Optimization and Verification of (Ethereum) Smart Contracts,Elvira Albert,Programme,,soap2022.txt
+10,2022,keynote,Static Analysis for Data Scientists,Caterina Urban,Programme,,soap2022.txt
+10,2022,keynote,Using static analysis to scale security at Meta,Francesco Logozzo,Programme,,soap2022.txt
+10,2022,session,Papers,,,,soap2022.txt
+10,2022,paper,BinFPE: accurate floating-point exception detection for GPU applications,Ignacio Laguna; Xinyi Li; Ganesh Gopalakrishnan,Papers,,soap2022.txt
+10,2022,paper,Modeling code manipulation in JIT compilers,HeuiChan Lim; Xiyu Kang; Saumya Debray,Papers,,soap2022.txt
+10,2022,paper,Statically detecting data leakages in data science code,Pavle Subotic; Uros Bojanic; Milan Stojic,Papers,,soap2022.txt
+10,2022,paper,Ensuring determinism in blockchain software with GoLiSA: an industrial experience report,Luca Olivieri; Fabio Tagliaferro; Vincenzo Arceri; Marco Ruaro; Luca Negrini; Agostino Cortesi; Pietro Ferrara; Fausto Spoto; Enrico Talin,Papers,,soap2022.txt
+10,2022,paper,ADA: a tool for visualizing the architectural overview of open-source repositories,Md Rakib Hossain Misu; Aleksandar Sasa Janjanin; Zhiqiang Bian; Valentin-Sebastian Burlacu; Naum Anteski,Papers,,soap2022.txt
+10,2022,paper,Abstract interpretation of Michelson smart-contracts,Guillaume Bau; Antoine Miné; Vincent Botbol; Mehdi Bouaziz,Papers,,soap2022.txt
+10,2022,paper,Towards an implementation of differential dynamic logic in PVS,J. Tanner Slagel; César A. Muñoz; Swee Balachandran; Mariano M. Moscato; Aaron Dutle; Paolo Masci; Lauren M. White,Papers,,soap2022.txt
+11,2023,session,Organizers,,,,soap2023.txt
+11,2023,talk,Organizing committee,Pietro Ferrara (organizer); Liana Hadarean (organizer),Organizers,,soap2023.txt
+11,2023,session,Programme,,,,soap2023.txt
+11,2023,keynote,Sound and Precise Static Analysis using a generalization of Static Single Assignment and Value Numbering,Tucker Taft,Programme,,soap2023.txt
+11,2023,keynote,Flux: Refinement types for Rust,Ranjit Jhala,Programme,,soap2023.txt
+11,2023,keynote,Applications of Symbolic Execution,William Hallahan,Programme,,soap2023.txt
+11,2023,session,Papers,,,,soap2023.txt
+11,2023,paper,Combining E-Graphs with Abstract Interpretation,Samuel Coward; George A. Constantinides; Theo Drane,Papers,,soap2023.txt
+11,2023,paper,Static Analysis of Data Transformations in Jupyter Notebooks,Luca Negrini; Guruprerana Shabadi; Caterina Urban,Papers,,soap2023.txt
+11,2023,paper,Speeding up Static Analysis with the Split Operator,Vincenzo Arceri; Greta Dolcetti; Enea Zaffanella,Papers,,soap2023.txt
+11,2023,paper,When Long Jumps Fall Short: Control-Flow Tracking and Misuse Detection for Non-local Jumps in C,Michael Schwarz; Julian Erhard; Vesal Vojdani; Simmo Saan; Helmut Seidl,Papers,,soap2023.txt
+11,2023,paper,HWASanIO: Detecting C/C++ Intra-object Overflows with Memory Shading,Konrad Hohentanner; Florian Kasten; Lukas Auer,Papers,,soap2023.txt
+11,2023,paper,Extensible and Scalable Architecture for Hybrid Analysis,Marc Miltenberger; Steven Arzt,Papers,,soap2023.txt
+11,2023,paper,User-Assisted Code Query Optimization,Ben Liblit; Yingjun Lyu; Rajdeep Mukherjee; Omer Tripp; Yanjun Wang,Papers,,soap2023.txt
+11,2023,paper,Completeness Thresholds for Memory Safety of Array Traversing Programs,Tobias Reinhard; Justus Fasse; Bart Jacobs,Papers,,soap2023.txt
+11,2023,paper,Crosys: Cross Architectural Dynamic Analysis,Sangrok Lee; Jieun Lee; Jaeyong Ko; Jaewoo Shim,Papers,,soap2023.txt
+11,2023,paper,RaceInjector: Injecting Races to Evaluate and Learn Dynamic Race Detection Algorithms,Michael Wang; Shashank Srikant; Malavika Samak; Una-May O'Reilly,Papers,,soap2023.txt
+12,2024,session,Organizers,,,,soap2024.txt
+12,2024,talk,Organizing committee,Raphaël Monat (organizer); Cindy Rubio-González (organizer),Organizers,,soap2024.txt
+12,2024,session,Programme,,,,soap2024.txt
+12,2024,keynote,Recent Advances in Floating-point (Static) Analyses,Eva Darulova,Programme,,soap2024.txt
+12,2024,keynote,Challenges and Opportunities in Program Analysis for JavaScript,Anders Møller,Programme,,soap2024.txt
+12,2024,keynote,Lightweight Resource Leak Verification and Inference,Manu Sridharan,Programme,,soap2024.txt
+12,2024,session,Papers,,,,soap2024.txt
+12,2024,paper,Dr Wenowdis: Specializing Dynamic Language C Extensions using Type Information,Maxwell Bernstein; Carl Friedrich Bolz-Tereick,Papers,,soap2024.txt
+12,2024,paper,Interleaving Static Analysis and LLM Prompting,Patrick J. Chapman; Cindy Rubio-González; Aditya V. Thakur,Papers,,soap2024.txt
+12,2024,paper,A Better Approximation for Interleaved Dyck Reachability,Giovanna Kobus Conrado; Andreas Pavlogiannis,Papers,,soap2024.txt
+12,2024,paper,Interactive Source-to-Source Optimizations Validated using Static Resource Analysis,Guillaume Bertholon; Arthur Charguéraud; Thomas Koehler; Begatim Bytyqi; Damien Rouhling,Papers,,soap2024.txt
+12,2024,paper,When to Stop Going Down the Rabbit Hole: Taming Context-Sensitivity on the Fly,Julian Erhard; Johanna Franziska Schinabeck; Michael Schwarz; Helmut Seidl,Papers,,soap2024.txt
+12,2024,paper,ValBench: Benchmarking Exact Value Analysis,Marc Miltenberger; Steven Arzt,Papers,,soap2024.txt
+12,2024,paper,Static Analysis for Transitioning to CHERI C/C++,Irina Dudina; Ian Stark,Papers,,soap2024.txt
+12,2024,paper,Misconceptions about Loops in C,Martin Brain; Mahdi Malkawi,Papers,,soap2024.txt
+13,2025,session,Organizers,,,,soap2025.txt
+13,2025,talk,Organizing committee,Kihong Heo (organizer); Luca Negrini (organizer),Organizers,,soap2025.txt
+13,2025,session,Programme,,,,soap2025.txt
+13,2025,keynote,"The MemCAD static analyser: shape, value and collection abstraction and application to OS verification",Xavier Rival,Programme,,soap2025.txt
+13,2025,keynote,Static Analysis from Code Graphs to Neural Networks,Yulei Sui,Programme,,soap2025.txt
+13,2025,keynote,Building X-Ray for enterprise-scale software,Charles Zhang,Programme,,soap2025.txt
+13,2025,session,Papers,,,,soap2025.txt
+13,2025,paper,Beyond Affine Loops: A Geometric Approach to Program Synthesis,Erdenebayar Bayarmagnai; Fatemeh Mohammadi; Rémi Prébet,Papers,,soap2025.txt
+13,2025,paper,Optimizing Type Migration for LLM-Based C-to-Rust Translation: A Data Flow Graph Approach,Qingxiao Xu; Jeff Huang,Papers,,soap2025.txt
+13,2025,paper,Compositional Static Callgraph Reachability Analysis for WhatsApp Android App Health,Ákos Hajdu; Roman Lee; Gavin Weng; Nilesh Agrawal; Jérémy Dubreil,Papers,,soap2025.txt
+13,2025,paper,Towards Bit-Level Dominance Preserving Quantization of Neural Classifiers,Dorra Ben Khalifa; Matthieu Martel,Papers,,soap2025.txt
+13,2025,paper,Universal High-Performance CFL-Reachability via Matrix Multiplication,Ilia Muravev; Semyon V. Grigorev,Papers,,soap2025.txt
+13,2025,paper,Scalable Language Agnostic Taint Tracking using Explicit Data Dependencies,Sedick David Baker Effendi; Xavier Pinho; Andrei Michael Dreyer; Fabian Yamaguchi,Papers,,soap2025.txt
+13,2025,paper,Pick Your Call Graphs Well: On Scaling IFDS-Based Data-Flow Analyses,Kadiray Karakaya; Palaniappan Muthuraman; Eric Bodden,Papers,,soap2025.txt
+14,2026,session,Organizers,,,,soap2026.txt
+14,2026,talk,Organizing committee,Yue Li (organizer); Debasmita Lohar (organizer),Organizers,,soap2026.txt
+14,2026,session,Programme,,,,soap2026.txt
+14,2026,keynote,How Context-Sensitive Static Analysis Led to the Best Smart Contract Decompiler,Yannis Smaragdakis,Programme,,soap2026.txt
+14,2026,keynote,Compositional Data-Flow Analysis at Industrial Scale,Michael Emmi,Programme,,soap2026.txt
+14,2026,keynote,Compiler-assisted Translation Validation,Qirun Zhang,Programme,,soap2026.txt
+14,2026,session,Papers,,,,soap2026.txt
+14,2026,paper,Exploring Locally Bounded Translation Validation,Alborz Jelvani; Richard P. Martin; Santosh Nagarakatte,Papers,,soap2026.txt
+14,2026,paper,Ravencheck: Effectively-Propositional Reasoning for Rust,Kunha Kim; Nicholas V. Lewchenko; Bor-Yuh Evan Chang; Gowtham Kaki,Papers,,soap2026.txt
+14,2026,paper,Compile-Time Java Stream Fusion via mapMulti,Yegor Bugayenko; Maxim Trunnikov; Vladimir Zakharov,Papers,,soap2026.txt
+14,2026,paper,Conditional Execution of Transpiler Passes Based on Per-Script Feature Detection,Rishipal Singh Bhatia,Papers,,soap2026.txt
+14,2026,paper,Scaling Static Code Analysis Adoption at WhatsApp iOS,Ákos Hajdu; Jorge Mendez; Sander van Valkenburg; Artem Kupriianets; Matteo Marescotti; Dulma Churchill; Sopot Cela,Papers,,soap2026.txt
+14,2026,paper,On the Effectiveness of Modular Testing in EvoSuite,Elizabeth Dinella,Papers,,soap2026.txt
+14,2026,paper,LLM-Integrated Declarative Program Analysis,Sara Baradaran; Amirmohammad Nazari; Mukund Raghothaman,Papers,,soap2026.txt
+14,2026,paper,Detecting Data Leaks in Multi-user LLM Apps via Automated User-Scoped Taint Analysis,Sanjib Kumar Sen; Bozhen Liu,Papers,,soap2026.txt
